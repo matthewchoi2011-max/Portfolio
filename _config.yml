@@ -1,0 +1,8 @@
+# GitHub Pages (Settings → Pages → Deploy from branch: main, / root)
+title: Matthew Choi — Engineering Portfolio
+description: Robotics, measurement automation, mechanical design
+theme: jekyll-theme-minimal
+exclude:
+  - CLAUDE.md
+  - docs/templates
+  - projects/_template

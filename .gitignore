@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+_site/
+.jekyll-cache/
+*.tmp
+# raw work data never goes in this repo
+raw/
