@@ -9,23 +9,27 @@ Phases follow `docs/templates/phase-plan.md`. Dates are a first draft.
 - [ ] First monthly log written (`log/2026-12.md`)
 - [ ] Clear with manager what can be shown about the work project
 
-## Phase 1: Choose and design the flagship (2027-02 → 2027-04)
-**Goal:** pick manipulator vs mobile robot; CAD and bill of materials done.
-- [ ] Decision record DR-001 (platform)
-- [ ] ROS 2 basics working in simulation
-- [ ] CAD v1 + BOM
+## Phase 1: Design the encoder study (2027-02 → 2027-04)
+**Goal:** test plan, rig design and bill of materials done; ROS 2 basics working.
+- [ ] Decision records: CAD ownership (own design vs. kit chassis), MCU, ground-truth method
+- [ ] Test plan: paths, surfaces, number of runs, metrics
+- [ ] Rig CAD v1 + BOM (4 encoder types, motor-shaft and wheel-shaft mounts)
+- [ ] ROS 2 differential-drive basics in simulation
 
-## Phase 2: Build v1 (2027-05 → 2027-10)
-**Goal:** hardware moves under ROS 2 control.
+## Phase 2: Build the rig (2027-05 → 2027-10)
+**Goal:** a differential-drive robot logging several encoders on one wheel, time-synchronized.
 - [ ] Mechanical + electrical build
-- [ ] Teleop and basic control loop
+- [ ] Timestamped multi-encoder capture into rosbag
+- [ ] Ground truth working (LiDAR + AprilTags or ceiling camera)
 - [ ] Failure reports for everything that breaks
 
-## Phase 3: Autonomy + measurement (2027-11 → 2028-05)
-**Goal:** one autonomous task with measured success rate.
-- [ ] Perception pipeline
-- [ ] Task demo + N-trial evaluation
-- [ ] Video
+## Phase 3: Run the study (2027-11 → 2028-05)
+**Goal:** the results table filled in, with error bars.
+- [ ] Runs on all paths and surfaces
+- [ ] Drift, heading, velocity-noise and speed-control analysis
+- [ ] Slip contribution separated out
+- [ ] Optional: encoder + IMU fusion comparison
+- [ ] Video + plots
 
 ## Phase 4: Curate (2028-06 → 2028-10)
 **Goal:** every case study complete; site public.

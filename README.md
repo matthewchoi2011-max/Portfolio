@@ -14,7 +14,7 @@
 
 | Project | Layer | One-line result | Status |
 |---|---|---|---|
-| [ROS 2 robot](projects/ros2-robot/) | Direction (flagship) | _TBD: e.g. "6-DOF arm, picks parts at ±2 mm"_ | Planned |
+| [Encoder study for wheel odometry](projects/encoder-odometry/) | Direction (flagship) | _TBD: "encoder type changed drift by X%/m vs. slip Y%/m"_ | Planned |
 | [Optical measurement automation](projects/lab-automation/) | Credibility (work) | _TBD: "cut measurement time from X to Y"_ | In progress |
 | [Combat robot](projects/combat-robot/) | Foundation | _TBD_ | Done |
 | [NBA simulation](projects/nba-sim/) | Supporting (software) | _TBD_ | In progress |
